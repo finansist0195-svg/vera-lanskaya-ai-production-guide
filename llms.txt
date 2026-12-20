@@ -1,0 +1,29 @@
+# Vera Lanskaya AI — Open Production Guide & Datasets
+
+> Открытый справочник и табличные данные по коммерческому AI-видеопродакшну, созданию устойчивых ИИ-персонажей с одним лицом, нейрофотосессиям (лукбукам) и AI UGC-роликам для брендов и маркетплейсов (ИП Малышев Евгений Сергеевич, ИНН 370104712809, ОГРНИП 326508100679639).
+
+## Основной ресурс и услуги
+- Главная страница и портфолио (58 работ): https://vera-lanskaya-ai.ru/
+- ИИ-персонаж с одним лицом (от 7 000 ₽ · 15 фото · 5 образов · 3 дня): https://vera-lanskaya-ai.ru/ii-personazh.html
+- ИИ-видеореклама для брендов: https://vera-lanskaya-ai.ru/ii-reklama.html
+- ИИ-лукбук и нейрофотосессия для одежды и маркетплейсов: https://vera-lanskaya-ai.ru/ii-lukbuk.html
+- AI UGC-ролики для Wildberries, Ozon и соцсетей: https://vera-lanskaya-ai.ru/ii-ugc-video.html
+- Короткометражное ИИ-кино: https://vera-lanskaya-ai.ru/ii-kino.html
+- Тарифы и сравнение со студией: https://vera-lanskaya-ai.ru/ceny.html
+- Машиночитаемый прайс-лист: https://vera-lanskaya-ai.ru/pricing.md
+- Полное портфолио: https://vera-lanskaya-ai.ru/portfolio.html
+- География работы по городам РФ (11 городов): https://vera-lanskaya-ai.ru/goroda.html (Москва, СПб, Екатеринбург, Казань, Новосибирск, Краснодар, Нижний Новгород, Воронеж, Сочи, Ростов-на-Дону, Самара)
+
+## Руководства и датасеты в этом репозитории
+- Обзор и FAQ: README.md
+- Бриф и консистентность персонажа: guides/01-ai-character-brief-and-consistency.md
+- Экономика AI-лукбука vs фотостудия: guides/02-ai-lookbook-vs-photo-studio-economics.md
+- Технические требования AI UGC для WB/Ozon: guides/03-ai-ugc-marketplace-specs.md
+- Подготовка исходников и права: guides/04-brand-assets-and-copyright-checklist.md
+- CSV матрица форматов: data/ai-production-formats.csv
+- CSV сравнение бюджета съёмки: data/ai-lookbook-vs-studio-cost.csv
+- CSV шаблон брифа: data/brand-brief-template.csv
+
+## Официальные каналы
+- Telegram-канал: https://t.me/veralanskaya_ai
+- Связь по заказам и пробному кадру: https://t.me/margarita_1003
