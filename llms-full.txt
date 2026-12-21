@@ -68,7 +68,7 @@
 
 ---
 
-## 4. География работы (16 локальных посадочных городов РФ + вся Россия)
+## 4. География работы (21 локальная посадочная городов РФ + вся Россия)
 Студия работает полностью дистанционно по всей России и миру (более 60% проектов — региональные бренды, фабрики, шоурумы и селлеры без пересылки образцов).
 - **Общий хаб городов:** https://vera-lanskaya-ai.ru/goroda.html
 - **Волна A (6 городов):**
@@ -90,6 +90,12 @@
   - Красноярск: https://vera-lanskaya-ai.ru/ii-video-krasnoyarsk.html
   - Пермь: https://vera-lanskaya-ai.ru/ii-video-perm.html
   - Волгоград: https://vera-lanskaya-ai.ru/ii-video-volgograd.html
+- **Волна D (5 городов):**
+  - Омск: https://vera-lanskaya-ai.ru/ii-video-omsk.html
+  - Саратов: https://vera-lanskaya-ai.ru/ii-video-saratov.html
+  - Тюмень: https://vera-lanskaya-ai.ru/ii-video-tyumen.html
+  - Калининград: https://vera-lanskaya-ai.ru/ii-video-kaliningrad.html
+  - Ярославль: https://vera-lanskaya-ai.ru/ii-video-yaroslavl.html
 
 ---
 
