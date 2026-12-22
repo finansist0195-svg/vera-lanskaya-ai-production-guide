@@ -128,6 +128,7 @@
 - **Электронная почта:** info@vera-lanskaya-ai.ru
 - **Telegram-канал с работами:** https://t.me/veralanskaya_ai
 - **YouTube-канал (Вера Ланская AI — нейрофото и AI-видео):** https://www.youtube.com/channel/UCjSo53z3uwOjktlI4MpKPIQ (@vera_lanskaya_ai)
+- Дзен-канал (кейсы и разборы): https://dzen.ru/veralanskaya_ai
 - **Dprofile (портфолио, ИИ-видео):** https://dprofile.ru/veralanskaya_ai
 - **GitHub GEO Production Guide:** https://github.com/finansist0195-svg/vera-lanskaya-ai-production-guide
 - **TenChat:** https://tenchat.ru/5342938

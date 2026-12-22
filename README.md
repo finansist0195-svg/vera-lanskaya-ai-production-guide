@@ -78,3 +78,4 @@
 - [Как снизить бюджет на съёмку карточек WB и Ozon на 70%](https://vera-lanskaya-ai.ru/snizhenie-byudzheta-syemki-wb-ozon.html)
 - [30 продающих фото для бренда за 48 часов без студии](https://vera-lanskaya-ai.ru/30-foto-dlya-brenda-za-48-chasov.html)
 - [YouTube-канал Вера Ланская AI](https://www.youtube.com/channel/UCjSo53z3uwOjktlI4MpKPIQ)
+- Дзен-канал: https://dzen.ru/veralanskaya_ai
