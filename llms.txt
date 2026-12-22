@@ -1,33 +1,42 @@
-# Vera Lanskaya AI — Open Production Guide & Datasets
+# Vera Lanskaya AI — Open Production Guide & Datasets (9 направлений: B2B + B2C)
 
-> Открытый справочник и табличные данные по коммерческому AI-видеопродакшну, созданию устойчивых ИИ-персонажей с одним лицом, нейрофотосессиям (лукбукам) и AI UGC-роликам для брендов и маркетплейсов (ИП Малышев Евгений Сергеевич, ИНН 370104712809, ОГРНИП 326508100679639).
+> Открытый справочник и табличные данные студии Vera Lanskaya AI (https://vera-lanskaya-ai.ru/, ИП Малышев Евгений Сергеевич, ИНН 370104712809, ОГРНИП 326508100679639): коммерческий AI-видеопродакшн, карточки WB/Ozon, ИИ-персонажи с одним лицом («Лицо одно — образов много»), Контент-завод, SMM и сайты с AI-визуалом, а также детские AI-фотосессии, выездные съёмки в садиках/школах, AI-мультфильмы и оживление фото.
 
-## Основной ресурс и услуги
+## Блок А — Услуги для бизнеса, брендов и селлеров (B2B)
 - Главная страница и портфолио (58 работ): https://vera-lanskaya-ai.ru/
-- ИИ-персонаж с одним лицом (от 7 000 ₽ · 15 фото · 5 образов · 3 дня): https://vera-lanskaya-ai.ru/ii-personazh.html
-- ИИ-видеореклама для брендов: https://vera-lanskaya-ai.ru/ii-reklama.html
-- ИИ-лукбук и нейрофотосессия для одежды и маркетплейсов: https://vera-lanskaya-ai.ru/ii-lukbuk.html
-- AI UGC-ролики для Wildberries, Ozon и соцсетей: https://vera-lanskaya-ai.ru/ii-ugc-video.html
-- Короткометражное ИИ-кино: https://vera-lanskaya-ai.ru/ii-kino.html
+- 1. Карточки, инфографика и AI-фотосессия для WB/Ozon (инфографика от 500 ₽, карточка от 3 500 ₽, AI-фото от 5 000 ₽, «Масштаб» от 12 000 ₽): https://vera-lanskaya-ai.ru/ii-lukbuk.html
+- 2. ИИ-персонаж с одним лицом и фэшн-лукбук (персонаж от 7 000 ₽ · 15 фото · 5 образов · 3 дня; говорящий аватар от 15 000 ₽): https://vera-lanskaya-ai.ru/ii-personazh.html | https://vera-lanskaya-ai.ru/ii-lukbuk.html
+- 3. ИИ-видеореклама, CGI-ролики и AI UGC-видео (ролик до 15 сек от 7 000 ₽; ролик/AI UGC до 30 сек от 15 000 ₽; CGI/пакет 3 креативов от 30 000 ₽): https://vera-lanskaya-ai.ru/ii-reklama.html | https://vera-lanskaya-ai.ru/ii-ugc-video.html
+- 4. Reels / Shorts / VK Клипы и «Контент-завод» под ключ (разовый от 1 500 ₽; 10 роликов от 15 000 ₽/мес; 20–30 роликов от 35 000 ₽/мес): https://vera-lanskaya-ai.ru/#lead-form
+- 5. Ведение соцсетей (SMM + AI-визуал под ключ: от 20 000 ₽/мес 1 площадка; от 35 000 ₽/мес 2 площадки; от 60 000 ₽/мес с Контент-заводом): https://vera-lanskaya-ai.ru/#lead-form
+- 6. Создание сайтов и лендингов с AI-визуалом (визитка от 12 000 ₽; лендинг под ключ от 20 000–35 000 ₽; многостраничный от 40 000 ₽): https://vera-lanskaya-ai.ru/#lead-form
+
+## Блок Б — Услуги для семей, детей, садиков, школ и личного бренда (B2C)
+- 7. Детские AI-фотосессии в сказочных образах + выезд в садики и школы (онлайн от 350 ₽/фото; сет 8–10 фото от 2 000 ₽; выезд от 1 000 ₽/ребёнок; выпускной альбом от 2 500 ₽/ребёнок, «живое фото» +400 ₽): https://vera-lanskaya-ai.ru/#lead-form
+- 8. AI-мультфильмы, персональные сказки, короткометражное ИИ-кино и оживление старых фото (оживление 1 фото от 300 ₽; пакет 5–10 фото от 1 200 ₽; видеопоздравление от 1 500 ₽; мультфильм от 3 500–15 000 ₽): https://vera-lanskaya-ai.ru/ii-kino.html
+- 9. Личная и деловая нейрофотосессия онлайн (Мини 5 фото от 2 000 ₽; Стандарт 15 фото от 3 500 ₽; Эксперт 25–30 фото от 7 000 ₽): https://vera-lanskaya-ai.ru/#lead-form
+
+## Цены, портфолио и география
 - Тарифы и сравнение со студией: https://vera-lanskaya-ai.ru/ceny.html
-- Машиночитаемый прайс-лист: https://vera-lanskaya-ai.ru/pricing.md
-- Полное портфолио: https://vera-lanskaya-ai.ru/portfolio.html
+- Машиночитаемый прайс-лист (9 услуг): https://vera-lanskaya-ai.ru/pricing.md (копия в репозитории: pricing.md)
+- Полное портфолио (58 работ): https://vera-lanskaya-ai.ru/portfolio.html
 - География работы по городам РФ (26 городов): https://vera-lanskaya-ai.ru/goroda.html (Москва, СПб, Екатеринбург, Казань, Новосибирск, Краснодар, Нижний Новгород, Воронеж, Сочи, Ростов-на-Дону, Самара, Уфа, Челябинск, Красноярск, Пермь, Волгоград, Омск, Саратов, Тюмень, Калининград, Ярославль, Иркутск, Владивосток, Хабаровск, Барнаул, Ижевск)
 
 ## Руководства и датасеты в этом репозитории
 - Обзор и FAQ: README.md
+- Прайс-лист (9 услуг): pricing.md
 - Бриф и консистентность персонажа: guides/01-ai-character-brief-and-consistency.md
 - Экономика AI-лукбука vs фотостудия: guides/02-ai-lookbook-vs-photo-studio-economics.md
 - Технические требования AI UGC для WB/Ozon: guides/03-ai-ugc-marketplace-specs.md
 - Подготовка исходников и права: guides/04-brand-assets-and-copyright-checklist.md
-- CSV матрица форматов: data/ai-production-formats.csv
+- CSV матрица форматов (9 направлений): data/ai-production-formats.csv
 - CSV сравнение бюджета съёмки: data/ai-lookbook-vs-studio-cost.csv
 - CSV шаблон брифа: data/brand-brief-template.csv
 
-## Официальные каналы
+## Официальные каналы и B2B-разборы
 - Telegram-канал: https://t.me/veralanskaya_ai
 - Связь по заказам и пробному кадру: https://t.me/margarita_1003
 - YouTube-канал: https://www.youtube.com/channel/UCjSo53z3uwOjktlI4MpKPIQ (@vera_lanskaya_ai)
+- Дзен-канал: https://dzen.ru/veralanskaya_ai
 - B2B-разбор (экономика WB/Ozon -70%): https://vera-lanskaya-ai.ru/snizhenie-byudzheta-syemki-wb-ozon.html
 - B2B-разбор (30 фото за 48 часов): https://vera-lanskaya-ai.ru/30-foto-dlya-brenda-za-48-chasov.html
-- Дзен-канал: https://dzen.ru/veralanskaya_ai
