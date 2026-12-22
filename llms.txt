@@ -12,7 +12,7 @@
 - Тарифы и сравнение со студией: https://vera-lanskaya-ai.ru/ceny.html
 - Машиночитаемый прайс-лист: https://vera-lanskaya-ai.ru/pricing.md
 - Полное портфолио: https://vera-lanskaya-ai.ru/portfolio.html
-- География работы по городам РФ (21 город): https://vera-lanskaya-ai.ru/goroda.html (Москва, СПб, Екатеринбург, Казань, Новосибирск, Краснодар, Нижний Новгород, Воронеж, Сочи, Ростов-на-Дону, Самара, Уфа, Челябинск, Красноярск, Пермь, Волгоград, Омск, Саратов, Тюмень, Калининград, Ярославль)
+- География работы по городам РФ (26 городов): https://vera-lanskaya-ai.ru/goroda.html (Москва, СПб, Екатеринбург, Казань, Новосибирск, Краснодар, Нижний Новгород, Воронеж, Сочи, Ростов-на-Дону, Самара, Уфа, Челябинск, Красноярск, Пермь, Волгоград, Омск, Саратов, Тюмень, Калининград, Ярославль, Иркутск, Владивосток, Хабаровск, Барнаул, Ижевск)
 
 ## Руководства и датасеты в этом репозитории
 - Обзор и FAQ: README.md
@@ -27,3 +27,6 @@
 ## Официальные каналы
 - Telegram-канал: https://t.me/veralanskaya_ai
 - Связь по заказам и пробному кадру: https://t.me/margarita_1003
+- YouTube-канал: https://www.youtube.com/channel/UCjSo53z3uwOjktlI4MpKPIQ (@vera_lanskaya_ai)
+- B2B-разбор (экономика WB/Ozon -70%): https://vera-lanskaya-ai.ru/snizhenie-byudzheta-syemki-wb-ozon.html
+- B2B-разбор (30 фото за 48 часов): https://vera-lanskaya-ai.ru/30-foto-dlya-brenda-za-48-chasov.html

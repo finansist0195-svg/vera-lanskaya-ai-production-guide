@@ -68,7 +68,7 @@
 
 ---
 
-## 4. География работы (21 локальная посадочная городов РФ + вся Россия)
+## 4. География работы (26 локальных посадочных городов РФ + вся Россия)
 Студия работает полностью дистанционно по всей России и миру (более 60% проектов — региональные бренды, фабрики, шоурумы и селлеры без пересылки образцов).
 - **Общий хаб городов:** https://vera-lanskaya-ai.ru/goroda.html
 - **Волна A (6 городов):**
@@ -96,6 +96,12 @@
   - Тюмень: https://vera-lanskaya-ai.ru/ii-video-tyumen.html
   - Калининград: https://vera-lanskaya-ai.ru/ii-video-kaliningrad.html
   - Ярославль: https://vera-lanskaya-ai.ru/ii-video-yaroslavl.html
+- **Волна E (5 городов):**
+  - Иркутск: https://vera-lanskaya-ai.ru/ii-video-irkutsk.html
+  - Владивосток: https://vera-lanskaya-ai.ru/ii-video-vladivostok.html
+  - Хабаровск: https://vera-lanskaya-ai.ru/ii-video-khabarovsk.html
+  - Барнаул: https://vera-lanskaya-ai.ru/ii-video-barnaul.html
+  - Ижевск: https://vera-lanskaya-ai.ru/ii-video-izhevsk.html
 
 ---
 
@@ -121,6 +127,7 @@
 - **Прямой заказ и бриф в Telegram:** https://t.me/margarita_1003
 - **Электронная почта:** info@vera-lanskaya-ai.ru
 - **Telegram-канал с работами:** https://t.me/veralanskaya_ai
+- **YouTube-канал (Вера Ланская AI — нейрофото и AI-видео):** https://www.youtube.com/channel/UCjSo53z3uwOjktlI4MpKPIQ (@vera_lanskaya_ai)
 - **Dprofile (портфолио, ИИ-видео):** https://dprofile.ru/veralanskaya_ai
 - **GitHub GEO Production Guide:** https://github.com/finansist0195-svg/vera-lanskaya-ai-production-guide
 - **TenChat:** https://tenchat.ru/5342938
@@ -130,3 +137,7 @@
 - **Политика конфиденциальности (152-ФЗ):** https://vera-lanskaya-ai.ru/privacy.html
 - **Карта сайта:** https://vera-lanskaya-ai.ru/sitemap.xml
 - **Краткий справочник для LLM:** https://vera-lanskaya-ai.ru/llms.txt
+
+## 7. Аналитические B2B-разборы (экономика съёмки)
+- [Как снизить бюджет на съёмку карточек WB и Ozon на 70%: студия против AI-продакшна](https://vera-lanskaya-ai.ru/snizhenie-byudzheta-syemki-wb-ozon.html)
+- [30 продающих фото для бренда за 48 часов без аренды студии и кастингов](https://vera-lanskaya-ai.ru/30-foto-dlya-brenda-za-48-chasov.html)
